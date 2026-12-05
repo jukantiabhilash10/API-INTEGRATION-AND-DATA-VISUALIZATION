@@ -4,10 +4,12 @@ Fetches forecast data from the OpenWeatherMap API and plots temperature and humi
 
 ## Features
 
+- Asks for a city name (default: Hyderabad)
 - Calls the OpenWeatherMap 5-day / 3-hour forecast endpoint
 - Extracts date and time, temperature (°C) and humidity (%)
 - Draws one line chart for temperature and one for humidity
-- Shows an error message if the request is rejected
+- Saves the charts as `temperature.png` and `humidity.png`
+- Shows a clear message for network errors or rejected requests
 
 ## Technologies
 
@@ -31,7 +33,7 @@ pip install -r requirements.txt
 python weather_visualization.py
 ```
 
-To change the location, edit `CITY` in `weather_visualization.py`.
+Enter a city when asked, or press Enter to use Hyderabad.
 
 ## Output
 
