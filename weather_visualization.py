@@ -1,10 +1,13 @@
+import os
 import requests
 import matplotlib.pyplot as plt
 import seaborn as sns
 import datetime
 
 # OpenWeatherMap API details
-API_KEY = "9d993757b777112d1bced25bbd11e02c"
+API_KEY = os.environ.get("OPENWEATHER_API_KEY")
+if not API_KEY:
+    raise SystemExit("Set the OPENWEATHER_API_KEY environment variable first.")
 BASE_URL = "https://api.openweathermap.org/data/2.5/forecast"
 
 # Define the city and parameters

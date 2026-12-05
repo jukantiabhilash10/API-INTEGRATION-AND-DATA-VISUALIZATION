@@ -1,89 +1,40 @@
-# 🌍 API Integration and Data Visualization
+# Weather API Integration and Visualization
 
-A Python project focused on fetching real-time weather data from an API, processing the data, and creating insightful visualizations to analyze weather patterns.
+Fetches forecast data from the OpenWeatherMap API and plots temperature and humidity trends.
 
----
+## Features
 
-## 📌 Project Overview
+- Calls the OpenWeatherMap 5-day / 3-hour forecast endpoint
+- Extracts date and time, temperature (°C) and humidity (%)
+- Draws one line chart for temperature and one for humidity
+- Shows an error message if the request is rejected
 
-This internship project covers integrating real-time weather data via the OpenWeatherMap API, efficiently processing the data with Pandas, and visualizing key weather parameters using Matplotlib and Seaborn for enhanced graphical insights.
+## Technologies
 
+Python 3, Requests, Matplotlib, Seaborn
 
----
+## Setup
 
-## 🔗 API Integration
+Get your own API key from [openweathermap.org](https://openweathermap.org/api) and set it as an environment variable:
 
-- Fetch real-time weather data including temperature, humidity, and other parameters using the OpenWeatherMap API.
-- Utilize the Requests library to handle API calls and retrieve JSON data.
+```bash
+export OPENWEATHER_API_KEY="your_key"        # macOS / Linux
+$env:OPENWEATHER_API_KEY="your_key"          # Windows PowerShell
+```
 
----
+## How to run
 
-## 📊 Data Handling & Processing
+```bash
+git clone https://github.com/jukantiabhilash10/API-INTEGRATION-AND-DATA-VISUALIZATION.git
+cd API-INTEGRATION-AND-DATA-VISUALIZATION
+pip install -r requirements.txt
+python weather_visualization.py
+```
 
-- Process and organize the fetched JSON data using Pandas for efficient analysis and manipulation.
-- Prepare the data for visualization and further exploration.
+To change the location, edit `CITY` in `weather_visualization.py`.
 
----
+## Output
 
-## 🎨 Data Visualization
+![Output 1](https://github.com/user-attachments/assets/7aeb3dc1-d689-4417-a22c-01b984a3da53)
 
-- Create insightful plots with Matplotlib for basic graphical representation.
-- Enhance visualizations with Seaborn to add statistical depth and improved aesthetics.
-- Use Matplotlib Dates (mdates) for accurate and clear date/time axis labeling.
-
----
-
-## 🚀 How to Run
-
-1. **Clone the repository:**
-
-    ```
-    git clone https://github.com/jukantiabhilash10/API-INTEGRATION-AND-DATA-VISUALIZATION.git
-    cd API-INTEGRATION-AND-DATA-VISUALIZATION
-    ```
-
-2. **Install required dependencies:**
-
-    ```
-    pip install -r requirements.txt
-    ```
-
-3. **Run the main script:**
-
-    ```
-    python whether_visualization.py
-    ```
-
----
-
-## 🗂 Project Structure
-
-API-INTEGRATION-AND-DATA-VISUALIZATION/
-├── whether_visualization.py 
-├── README.md
-├── requirements.txt
-└── additional_modules_or_files
-
----
-
-## 🛠 Technologies Used
-
-- Python 3  
-- Requests  
-- Pandas  
-- Matplotlib  
-- Seaborn  
-- Matplotlib Dates (mdates)  
-
----
-
-## 🤝 Contributing
-
-Contributions and improvements are welcome! Feel free to fork the repository and submit pull requests.
-### OUTPUT
-1>>>
-![Image](https://github.com/user-attachments/assets/7aeb3dc1-d689-4417-a22c-01b984a3da53)
-
-2>>>
-![Image](https://github.com/user-attachments/assets/3055fd2a-3527-4ee6-9bed-8f470d784285)
-
+![Output 2](https://github.com/user-attachments/assets/3055fd2a-3527-4ee6-9bed-8f470d784285)
